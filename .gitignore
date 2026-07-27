@@ -1,0 +1,19 @@
+# Requirements SQLite DB (build artefact; rebuild with scripts/init_db.sh)
+# The SQL files are the source of truth; the .db is disposable.
+requirements.db
+*.db
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+.mcp.env
+
+# agentic env vars
+.claude/claude.env
+.claude/analytics
